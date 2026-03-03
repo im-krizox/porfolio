@@ -12,6 +12,7 @@ import School from "@/components/icons/School.astro"
 import SectionContainer from "@/components/SectionContainer.astro"
 import Hero from "@/components/Hero.astro"
 import TitleSection from "@/components/TitleSection.astro"
+import Technologies from "@/sections/Technologies.astro"
 ---
 
 <Layout
@@ -27,16 +28,6 @@ import TitleSection from "@/components/TitleSection.astro"
     </SectionContainer>
     <div class="space-y-24">
 
-    <!-- Experiencia -->
-    <SectionContainer id="experiencia">
-      <TitleSection>
-      <Briefcase class="size-8" />
-      Experiencia laboral
-      </TitleSection>
-      <Experience />
-    </SectionContainer>
-    
-
     <!-- Proyectos -->
     <SectionContainer id="proyectos">
       <TitleSection>
@@ -45,6 +36,18 @@ import TitleSection from "@/components/TitleSection.astro"
       </TitleSection>
       <Projects />
     </SectionContainer>
+
+    <!-- Experiencia -->
+    <SectionContainer id="experiencia">
+      <TitleSection>
+      <Briefcase class="size-8" />
+      Experiencia laboral
+      </TitleSection>
+      <Experience />
+    </SectionContainer>
+
+    <!-- Technologies -->
+    <Technologies />
 
     <!-- Sobre mí -->
     <SectionContainer id="sobre-mi">

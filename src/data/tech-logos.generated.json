@@ -1,37 +1,37 @@
 [
   {
     "title": "Python",
-    "light": "/src/assets/logos/python.svg",
+    "light": "/logos/python.svg",
     "dark": null
   },
   {
     "title": "Pandas",
-    "light": "/src/assets/logos/pandas.svg",
+    "light": "/logos/pandas.svg",
     "dark": null
   },
   {
     "title": "NumPy",
-    "light": "/src/assets/logos/numpy.svg",
+    "light": "/logos/numpy.svg",
     "dark": null
   },
   {
     "title": "Jupyter",
-    "light": "/src/assets/logos/jupyter.svg",
+    "light": "/logos/jupyter.svg",
     "dark": null
   },
   {
     "title": "PostgreSQL",
-    "light": "/src/assets/logos/postgresql.svg",
+    "light": "/logos/postgresql.svg",
     "dark": null
   },
   {
     "title": "Docker",
-    "light": "/src/assets/logos/docker.svg",
+    "light": "/logos/docker.svg",
     "dark": null
   },
   {
     "title": "Git",
-    "light": "/src/assets/logos/git.svg",
+    "light": "/logos/git.svg",
     "dark": null
   }
 ]

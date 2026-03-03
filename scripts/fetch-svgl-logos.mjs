@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
-const LOGOS_DIR = join(ROOT, "src", "assets", "logos");
+const LOGOS_DIR = join(ROOT, "public", "logos");
 const MANIFEST_PATH = join(ROOT, "src", "data", "tech-logos.generated.json");
 
 const tech = [
@@ -94,7 +94,7 @@ async function processItem(item) {
         const svg = await fetchSvg(DEVICON_FALLBACKS[item.title]);
         const filePath = join(LOGOS_DIR, `${safe}.svg`);
         await writeFile(filePath, svg, "utf-8");
-        entry.light = `/src/assets/logos/${safe}.svg`;
+        entry.light = `/logos/${safe}.svg`;
         return entry;
       }
       console.warn(`  ⚠ No results for "${item.title}"`);
@@ -115,19 +115,19 @@ async function processItem(item) {
       const svg = await fetchSvg(route);
       const filePath = join(LOGOS_DIR, `${safe}.svg`);
       await writeFile(filePath, svg, "utf-8");
-      entry.light = `/src/assets/logos/${safe}.svg`;
+      entry.light = `/logos/${safe}.svg`;
     } else if (route && typeof route === "object") {
       if (route.light) {
         const svg = await fetchSvg(route.light);
         const filePath = join(LOGOS_DIR, `${safe}.svg`);
         await writeFile(filePath, svg, "utf-8");
-        entry.light = `/src/assets/logos/${safe}.svg`;
+        entry.light = `/logos/${safe}.svg`;
       }
       if (route.dark) {
         const svg = await fetchSvg(route.dark);
         const filePath = join(LOGOS_DIR, `${safe}-dark.svg`);
         await writeFile(filePath, svg, "utf-8");
-        entry.dark = `/src/assets/logos/${safe}-dark.svg`;
+        entry.dark = `/logos/${safe}-dark.svg`;
       }
     }
   } catch (err) {

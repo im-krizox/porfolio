@@ -15,8 +15,8 @@ importers:
         specifier: ^4.4.2
         version: 4.4.2(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(jiti@1.21.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(yaml@2.8.0)
       '@astrojs/tailwind':
-        specifier: 5.1.0
-        version: 5.1.0(astro@4.4.5(typescript@5.3.3))(tailwindcss@3.4.1)
+        specifier: 5.0.3
+        version: 5.0.3(astro@4.4.5(typescript@5.3.3))(tailwindcss@3.4.1)
       '@fontsource-variable/onest':
         specifier: 5.0.2
         version: 5.0.2
@@ -101,8 +101,8 @@ packages:
       react: ^17.0.2 || ^18.0.0 || ^19.0.0
       react-dom: ^17.0.2 || ^18.0.0 || ^19.0.0
 
-  '@astrojs/tailwind@5.1.0':
-    resolution: {integrity: sha512-BJoCDKuWhU9FT2qYg+fr6Nfb3qP4ShtyjXGHKA/4mHN94z7BGcmauQK23iy+YH5qWvTnhqkd6mQPQ1yTZTe9Ig==}
+  '@astrojs/tailwind@5.0.3':
+    resolution: {integrity: sha512-p+uFa1PNuV8RxhGkPUFgVq8CUbmS3xr0u5k1An2xKECLotRh7vsrGcPUijHvYOt42URohcg8rIq0CxNoVMhReg==}
     peerDependencies:
       astro: ^3.0.0 || ^4.0.0
       tailwindcss: ^3.0.24
@@ -2797,7 +2797,7 @@ snapshots:
       - tsx
       - yaml
 
-  '@astrojs/tailwind@5.1.0(astro@4.4.5(typescript@5.3.3))(tailwindcss@3.4.1)':
+  '@astrojs/tailwind@5.0.3(astro@4.4.5(typescript@5.3.3))(tailwindcss@3.4.1)':
     dependencies:
       astro: 4.4.5(typescript@5.3.3)
       autoprefixer: 10.4.21(postcss@8.5.5)

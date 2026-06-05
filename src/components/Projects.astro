@@ -1,41 +1,80 @@
 ---
+import BigQuery from "./icons/BigQuery.astro"
 import GitHub from "./icons/GitHub.astro"
-import NextJS from "./icons/NextJS.astro"
-import Tailwind from "./icons/Tailwind.astro"
-import MongoDB from "./icons/MongoDB.astro"
-import React from "./icons/React.astro"
 import GraphQL from "./icons/GraphQL.astro"
 import Link from "./icons/Link.astro"
 import LinkButton from "./LinkButton.astro"
+import MongoDB from "./icons/MongoDB.astro"
+import NextJS from "./icons/NextJS.astro"
+import Pandas from "./icons/Pandas.astro"
+import Python from "./icons/Python.astro"
+import React from "./icons/React.astro"
+import ScikitLearn from "./icons/Scikit-Learn.astro"
+import Streamlit from "./icons/Streamlit.astro"
+import Tailwind from "./icons/Tailwind.astro"
 
 const TAGS = {
-  NEXT: {
-    name: "Next.js",
-    class: "bg-black text-white",
-    icon: NextJS,
-  },
-  TAILWIND: {
-    name: "TailwindCSS",
-    class: "bg-[#003159] text-white",
-    icon: Tailwind,
-  },
-  MONGODB: {
-    name: "MongoDB",
-    class: "bg-[#13aa52] text-white",
-    icon: MongoDB,
-  },
-  REACT: {
-    name: "React",
-    class: "bg-[#0537c3] text-white",
-    icon: React,
+  BIGQUERY: {
+    name: "BigQuery",
+    class: "bg-[#4285f4] text-white",
+    icon: BigQuery,
   },
   GRAPHQL: {
     name: "GraphQL",
     class: "bg-[#ef8ee7] text-white",
     icon: GraphQL,
   },
+  MONGODB: {
+    name: "MongoDB",
+    class: "bg-[#13aa52] text-white",
+    icon: MongoDB,
+  },
+  NEXT: {
+    name: "Next.js",
+    class: "bg-black text-white",
+    icon: NextJS,
+  },
+  PANDAS: {
+    name: "Pandas",
+    class: "bg-[#6a4fc8] text-white",
+    icon: Pandas,
+  },
+  PYTHON: {
+    name: "Python",
+    class: "bg-[#5b9bd5] text-white",
+    icon: Python,
+  },
+  REACT: {
+    name: "React",
+    class: "bg-[#0537c3] text-white",
+    icon: React,
+  },
+  SCIKIT_LEARN: {
+    name: "Scikit-Learn",
+    class: "bg-[#d4780f] text-white",
+    icon: ScikitLearn,
+  },
+  STREAMLIT: {
+    name: "Streamlit",
+    class: "bg-white text-black",
+    icon: Streamlit,
+  },
+  TAILWIND: {
+    name: "TailwindCSS",
+    class: "bg-[#003159] text-white",
+    icon: Tailwind,
+  },
 }
 const PROJECTS = [
+{
+    title: "SMART SUPPLY CHAIN - Plataforma analítica de cadena de suministro",
+    description:
+      "Pipeline analítico end-to-end sobre datos de e-commerce brasileño (Olist, ~1.4M filas). Incluye ETL con esquema estrella en BigQuery, clustering de vendedores (K-Means), pronóstico de demanda (SARIMA), clasificación de retrasos con Random Forest (F1=0.39) y un agente conversacional híbrido (rule-based + Gemini)",
+    link: "https://smartsupplychainn.streamlit.app/",
+    github: "https://github.com/im-krizox/proyecto-mineria_de_datos",
+    image: "/projects/smart-supply-chain.webp",
+    tags: [TAGS.PYTHON, TAGS.STREAMLIT, TAGS.SCIKIT_LEARN, TAGS.PANDAS, TAGS.BIGQUERY],
+  },  
   {
     title: "QUICKLY-CRM - Un eficaz sistema CRM para pequeñas empresas",
     description:
@@ -44,7 +83,7 @@ const PROJECTS = [
     github: "https://github.com/im-krizox/crm-graphql-frontend",
     image: "/projects/quickly-crm.webp",
     tags: [TAGS.REACT, TAGS.NEXT, TAGS.TAILWIND, TAGS.GRAPHQL, TAGS.MONGODB],
-  },
+  }
 ]
 ---
 
@@ -67,7 +106,7 @@ const PROJECTS = [
           {tags.map((tag) => (
             <li>
               <span
-                class={`inline-flex items-center justify-center gap-x-2 rounded-full text-xs ${tag.class} py-1 px-2 `}
+                class={`inline-flex items-center justify-center gap-x-2 rounded-full text-xs ${tag.class} py-1 px-2 whitespace-nowrap`}
               >
                 <tag.icon class="size-4" />
                 {tag.name}
@@ -98,6 +137,3 @@ const PROJECTS = [
     ))
   }
 </div>
-
-
-

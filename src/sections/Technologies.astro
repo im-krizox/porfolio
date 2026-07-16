@@ -1,0 +1,32 @@
+---
+import TechStripes from "@/components/react/TechStripes";
+import SectionContainer from "@/components/SectionContainer.astro";
+import TitleSection from "@/components/TitleSection.astro";
+---
+
+<SectionContainer id="technologies">
+  <TitleSection>
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      class="size-7"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      stroke-width="2"
+      stroke="currentColor"
+      fill="none"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    >
+      <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+      <path d="M7.5 10.5l-3.5 3.5l3.5 3.5"></path>
+      <path d="M16.5 10.5l3.5 3.5l-3.5 3.5"></path>
+      <path d="M14 6l-4 12"></path>
+    </svg>
+    Tecnologías
+  </TitleSection>
+  <p class="mb-8 text-gray-600 dark:text-gray-400">
+    Tecnologías y herramientas que manejo en mi día a día.
+  </p>
+  <TechStripes client:load />
+</SectionContainer>

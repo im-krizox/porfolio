@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Python",
+    "light": "/logos/python.svg",
+    "dark": null
+  },
+  {
+    "title": "Pandas",
+    "light": "/logos/pandas.svg",
+    "dark": null
+  },
+  {
+    "title": "NumPy",
+    "light": "/logos/numpy.svg",
+    "dark": null
+  },
+  {
+    "title": "Jupyter",
+    "light": "/logos/jupyter.svg",
+    "dark": null
+  },
+  {
+    "title": "PostgreSQL",
+    "light": "/logos/postgresql.svg",
+    "dark": null
+  },
+  {
+    "title": "Docker",
+    "light": "/logos/docker.svg",
+    "dark": null
+  },
+  {
+    "title": "Git",
+    "light": "/logos/git.svg",
+    "dark": null
+  }
+]
